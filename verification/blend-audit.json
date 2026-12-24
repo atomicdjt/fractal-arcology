@@ -1,0 +1,50 @@
+[
+  {
+    "file": "Eden Arcology.blend",
+    "objects": 3284,
+    "meshes": 119,
+    "assets": 0,
+    "images": [],
+    "sounds": [],
+    "fonts": [],
+    "libraries": [],
+    "text_blocks": [],
+    "external_paths": []
+  },
+  {
+    "file": "Nexus Arcology.blend",
+    "objects": 3974,
+    "meshes": 147,
+    "assets": 0,
+    "images": [],
+    "sounds": [],
+    "fonts": [],
+    "libraries": [],
+    "text_blocks": [],
+    "external_paths": []
+  },
+  {
+    "file": "Prime Arcology.blend",
+    "objects": 3805,
+    "meshes": 120,
+    "assets": 0,
+    "images": [],
+    "sounds": [],
+    "fonts": [],
+    "libraries": [],
+    "text_blocks": [],
+    "external_paths": []
+  },
+  {
+    "file": "FRACTAL Architectural Kit.blend",
+    "objects": 56,
+    "meshes": 56,
+    "assets": 56,
+    "images": [],
+    "sounds": [],
+    "fonts": [],
+    "libraries": [],
+    "text_blocks": [],
+    "external_paths": []
+  }
+]

@@ -1,0 +1,128 @@
+{
+  "blender": "5.2.1 LTS",
+  "package": "bl_ext.user_default.fractal_arcology",
+  "seconds": 14.75,
+  "matrix": [
+    {
+      "preset": "PRIME",
+      "seed": 42,
+      "mesh_objects": 3798,
+      "unique_meshes": 120,
+      "triangles": 1309572,
+      "unique_triangles": 62532,
+      "generation_seconds": 0.421
+    },
+    {
+      "preset": "PRIME",
+      "seed": 58,
+      "mesh_objects": 3797,
+      "unique_meshes": 120,
+      "triangles": 1308228,
+      "unique_triangles": 62260,
+      "generation_seconds": 0.642
+    },
+    {
+      "preset": "SKYBORNE",
+      "seed": 42,
+      "mesh_objects": 3687,
+      "unique_meshes": 108,
+      "triangles": 1176216,
+      "unique_triangles": 59544,
+      "generation_seconds": 0.584
+    },
+    {
+      "preset": "SKYBORNE",
+      "seed": 58,
+      "mesh_objects": 3663,
+      "unique_meshes": 108,
+      "triangles": 1148952,
+      "unique_triangles": 59084,
+      "generation_seconds": 0.588
+    },
+    {
+      "preset": "EDEN",
+      "seed": 42,
+      "mesh_objects": 3142,
+      "unique_meshes": 119,
+      "triangles": 1281244,
+      "unique_triangles": 57752,
+      "generation_seconds": 0.503
+    },
+    {
+      "preset": "EDEN",
+      "seed": 58,
+      "mesh_objects": 3276,
+      "unique_meshes": 119,
+      "triangles": 1344036,
+      "unique_triangles": 58084,
+      "generation_seconds": 0.522
+    },
+    {
+      "preset": "NEXUS",
+      "seed": 42,
+      "mesh_objects": 3780,
+      "unique_meshes": 134,
+      "triangles": 801856,
+      "unique_triangles": 69556,
+      "generation_seconds": 0.66
+    },
+    {
+      "preset": "NEXUS",
+      "seed": 58,
+      "mesh_objects": 3966,
+      "unique_meshes": 147,
+      "triangles": 858724,
+      "unique_triangles": 76984,
+      "generation_seconds": 0.744
+    },
+    {
+      "preset": "CITADEL",
+      "seed": 42,
+      "mesh_objects": 2419,
+      "unique_meshes": 106,
+      "triangles": 895824,
+      "unique_triangles": 52696,
+      "generation_seconds": 0.423
+    },
+    {
+      "preset": "CITADEL",
+      "seed": 58,
+      "mesh_objects": 2739,
+      "unique_meshes": 107,
+      "triangles": 975844,
+      "unique_triangles": 54140,
+      "generation_seconds": 0.399
+    },
+    {
+      "preset": "FRONTIER",
+      "seed": 42,
+      "mesh_objects": 697,
+      "unique_meshes": 46,
+      "triangles": 361060,
+      "unique_triangles": 21500,
+      "generation_seconds": 0.125
+    },
+    {
+      "preset": "FRONTIER",
+      "seed": 58,
+      "mesh_objects": 782,
+      "unique_meshes": 66,
+      "triangles": 394912,
+      "unique_triangles": 31296,
+      "generation_seconds": 0.15
+    }
+  ],
+  "asset_count": 56,
+  "glb_bytes": 934856,
+  "glb_meshes": 38,
+  "passed": [
+    "isolated ZIP installation and enable",
+    "generate and validate",
+    "unrelated object survives regeneration and removal",
+    "lighting and flight",
+    "GLB export and reimport",
+    "12 preset/seed cases",
+    "asset catalog",
+    "disable and enable"
+  ]
+}

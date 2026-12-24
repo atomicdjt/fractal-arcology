@@ -1,0 +1,8 @@
+VERSION 1
+9b863d56-4648-56b6-828a-221555a904c7:Habitation:Habitation
+2cb2a682-0ee8-5882-8f71-1690a5149a94:Structure:Structure
+13997125-e476-5d73-b67d-1f080cbf2948:Envelope:Envelope
+b0cf5385-89e3-57e0-a657-6d5d682d01c5:Transport:Transport
+a3661dae-2896-5424-9a52-7dbede6c8a12:Landscape:Landscape
+398bc602-a06a-57d1-a7f3-d6592b233e70:Planting:Planting
+99781257-3502-5e32-b280-668e077d8de8:Interiors:Interiors

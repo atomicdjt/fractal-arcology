@@ -1,0 +1,14 @@
+schema_version = "1.0.0"
+id = "fractal_arcology"
+version = "0.1.0"
+name = "FRACTAL"
+tagline = "Generate connected futuristic arcologies"
+maintainer = "FRACTAL contributors"
+type = "add-on"
+blender_version_min = "5.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+tags = ["3D View", "Add Mesh"]
+
+[permissions]
+files = "Read and write settings and export generated geometry"
+
